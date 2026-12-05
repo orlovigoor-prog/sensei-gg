@@ -4,18 +4,18 @@ export const lolMetaSnapshot = {
   "queue": "ranked-solo-duo",
   "rankBracket": "all",
   "rankLabel": "All ranks",
-  "patch": "16.22",
-  "patchBuild": "16.22.1",
+  "patch": "16.23",
+  "patchBuild": "16.23.1",
   "patchSource": {
     "provider": "riot-data-dragon-realm",
     "realm": "na",
     "url": "https://ddragon.leagueoflegends.com/realms/na.json",
-    "observedAt": "2026-11-14T05:07:08.418Z"
+    "observedAt": "2026-12-05T01:47:36.246Z"
   },
-  "updatedAt": "2026-11-14T05:07:09.594Z",
+  "updatedAt": "2026-12-05T01:47:38.280Z",
   "source": {
     "provider": "lolalytics-tier-list",
-    "url": "https://lolalytics.com/lol/tierlist/?tier=all&patch=16.22&view=grid",
+    "url": "https://lolalytics.com/lol/tierlist/?tier=all&patch=16.23&view=grid",
     "mode": "backend-snapshot",
     "refreshStrategy": "per-game-patch",
     "note": "Internal backend tier-list snapshot. Do not render this label in the client UI. Runtime client scraping is intentionally disabled."
@@ -25,60 +25,62 @@ export const lolMetaSnapshot = {
       "sourceRows": 60,
       "tiers": {
         "S+": [
+          "Zoe"
+        ],
+        "S": [
+          "Aurelion Sol",
+          "Fiora",
+          "Sion"
+        ],
+        "S-": [
+          "Tryndamere",
+          "Viktor",
+          "Zaahen"
+        ],
+        "A+": [
+          "Anivia",
+          "Darius",
+          "Garen",
           "Irelia",
+          "Teemo"
+        ],
+        "A": [
+          "Dr. Mundo",
+          "Kled",
+          "Lissandra",
+          "Naafiri",
+          "Olaf",
+          "Singed",
           "Zac",
           "Zed"
         ],
-        "S": [
-          "Fiora",
-          "Zoe"
-        ],
-        "S-": [
-          "Aurelion Sol",
-          "Gangplank",
-          "Mordekaiser",
-          "Singed"
-        ],
-        "A+": [
-          "Kayle",
-          "Lissandra",
-          "Malphite",
-          "Sion",
-          "Teemo",
-          "Zaahen"
-        ],
-        "A": [
-          "Aurora",
-          "Cho'Gath",
-          "Garen",
-          "Ornn",
-          "Poppy",
-          "Viktor"
-        ],
         "A-": [
-          "Akshan",
-          "Anivia",
-          "Camille",
-          "Dr. Mundo",
-          "Olaf",
-          "Shen"
-        ],
-        "B+": [
-          "Akali",
-          "Darius",
-          "Kled",
-          "Naafiri",
-          "Tryndamere",
+          "Malphite",
+          "Mordekaiser",
+          "Ornn",
+          "Shen",
           "Urgot",
-          "Volibear",
           "Yone"
         ],
-        "B": [
-          "Gwen",
-          "Jax",
+        "B+": [
+          "Akshan",
+          "Camille",
+          "Cho'Gath",
+          "Kayle",
+          "Poppy",
           "Rek'Sai",
+          "Volibear"
+        ],
+        "B": [
+          "Akali",
+          "Gangplank",
+          "Gwen",
+          "Heimerdinger",
+          "Maokai",
+          "Pantheon",
           "Renekton",
-          "Tahm Kench"
+          "Tahm Kench",
+          "Vladimir"
         ]
       }
     },
@@ -87,68 +89,68 @@ export const lolMetaSnapshot = {
       "tiers": {
         "S+": [
           "Cho'Gath",
-          "Wukong"
+          "Darius"
         ],
         "S": [
-          "Lillia",
-          "Master Yi",
-          "Zac"
+          "Sion",
+          "Viego",
+          "Wukong"
         ],
         "S-": [
-          "Shyvana",
-          "Viego"
+          "JarvanIV",
+          "Lillia",
+          "Zaahen"
         ],
         "A+": [
           "Bel'Veth",
-          "Darius",
-          "Ekko",
-          "Zaahen"
-        ],
-        "A": [
           "Briar",
-          "Elise",
-          "Jax",
-          "Kayn",
-          "Sion",
+          "Ekko",
           "Tryndamere"
         ],
-        "A-": [
-          "Karthus",
-          "Olaf",
-          "Rek'Sai",
-          "Taliyah",
-          "Talon",
+        "A": [
+          "Elise",
+          "Fizz",
+          "Kayn",
+          "Sejuani",
           "Warwick"
         ],
-        "B+": [
+        "A-": [
           "Aatrox",
-          "Fiddlesticks",
-          "Graves",
-          "JarvanIV",
-          "Sejuani",
-          "XinZhao"
-        ],
-        "B": [
-          "Amumu",
-          "Gragas",
-          "Hecarim",
           "Naafiri",
-          "Nunu & Willump",
+          "Olaf",
+          "Rek'Sai",
+          "Shyvana",
+          "Taliyah",
+          "Zac"
+        ],
+        "B+": [
+          "Amumu",
+          "Jax",
+          "Kindred",
+          "Maokai",
+          "Nidalee",
           "Rammus",
-          "Shen",
-          "Udyr",
           "Volibear"
         ],
+        "B": [
+          "Hecarim",
+          "Ivern",
+          "Karthus",
+          "Shen",
+          "Talon",
+          "XinZhao"
+        ],
         "B-": [
-          "Fizz",
-          "LeeSin",
-          "Maokai",
-          "Poppy"
+          "Fiddlesticks",
+          "Gragas",
+          "Graves",
+          "Kha'Zix",
+          "Master Yi",
+          "Udyr"
         ],
         "C+": [
-          "Ivern",
-          "Kha'Zix",
-          "Nidalee"
+          "LeeSin",
+          "Vi"
         ]
       }
     },
@@ -161,137 +163,134 @@ export const lolMetaSnapshot = {
         ],
         "S": [
           "Ahri",
-          "Aurelion Sol",
-          "Hwei",
-          "Katarina"
-        ],
-        "S-": [
-          "Veigar",
+          "Galio",
           "Vladimir"
         ],
-        "A+": [
-          "Lux",
-          "Swain",
-          "Tryndamere",
-          "TwistedFate",
-          "Xerath",
-          "Zilean"
-        ],
-        "A": [
+        "S-": [
+          "Aurelion Sol",
           "Fizz",
-          "LeBlanc",
-          "Lissandra",
+          "Hwei",
+          "Vel'Koz"
+        ],
+        "A+": [
+          "Kassadin",
+          "Katarina",
+          "Lux",
           "Sion",
-          "Vel'Koz",
-          "Vex",
+          "Tryndamere",
           "Viktor"
         ],
+        "A": [
+          "Annie",
+          "Lissandra",
+          "Riven",
+          "Swain",
+          "TwistedFate",
+          "Veigar",
+          "Xerath",
+          "Yasuo"
+        ],
         "A-": [
-          "Gragas",
+          "Garen",
+          "Heimerdinger",
+          "Malzahar",
+          "Pantheon",
           "Singed",
-          "Syndra"
+          "Zilean"
         ],
         "B+": [
           "Diana",
-          "Garen",
-          "Kassadin",
-          "Kayle",
-          "Malphite",
-          "Malzahar",
-          "Pantheon",
-          "Talon"
+          "Gragas",
+          "Naafiri",
+          "Talon",
+          "Vex"
         ],
         "B": [
-          "Akali",
           "Akshan",
-          "Aurora",
-          "Cho'Gath",
-          "Heimerdinger",
-          "Irelia",
-          "Naafiri",
-          "Riven",
-          "Sylas",
-          "Taliyah"
+          "Anivia",
+          "Kayle",
+          "Qiyana",
+          "Zoe"
         ],
         "B-": [
-          "Annie",
-          "Qiyana",
-          "Zed",
-          "Zoe"
+          "Aurora",
+          "Irelia",
+          "Malphite",
+          "Sylas"
         ]
       }
     },
     "ADC": {
-      "sourceRows": 52,
+      "sourceRows": 54,
       "tiers": {
         "S+": [
           "Katarina"
         ],
         "S": [
           "Karthus",
-          "Zeri"
+          "Vladimir"
         ],
         "S-": [
           "Aurelion Sol",
-          "Hwei"
+          "Zeri"
         ],
         "A+": [
-          "Jhin",
+          "Hwei",
+          "Jinx",
           "Swain"
         ],
         "A": [
-          "Jinx",
-          "Kog'Maw",
-          "Veigar",
+          "Jhin",
+          "Twitch",
+          "Vel'Koz",
           "Yasuo"
         ],
         "A-": [
-          "Vel'Koz",
-          "Vladimir",
+          "Corki",
+          "Kog'Maw",
+          "Nilah",
+          "Veigar",
           "Xayah"
         ],
         "B+": [
           "Lux",
           "Miss Fortune",
-          "Sivir",
           "Smolder",
-          "Twitch"
-        ],
-        "B": [
-          "Aphelios",
-          "Kai'Sa",
-          "Kalista",
-          "Nilah",
-          "Senna",
-          "Tristana",
           "Xerath"
         ],
+        "B": [
+          "Draven",
+          "Kai'Sa",
+          "Tristana"
+        ],
         "B-": [
-          "Samira"
+          "Aphelios",
+          "Senna",
+          "Ziggs"
         ],
         "C+": [
           "Brand",
-          "Corki",
-          "Draven",
-          "Ziggs"
+          "Seraphine",
+          "Sivir"
         ],
         "C": [
-          "Ashe",
           "Cassiopeia",
-          "Seraphine"
+          "Ezreal",
+          "Samira"
         ],
         "C-": [
-          "Caitlyn",
+          "Kalista",
           "Vayne"
         ],
         "D+": [
-          "Lucian"
+          "Varus"
         ],
         "D": [
-          "Ezreal"
+          "Caitlyn"
         ],
         "D-": [
-          "Varus"
+          "Ashe",
+          "Lucian"
         ]
       }
     },
@@ -299,58 +298,57 @@ export const lolMetaSnapshot = {
       "sourceRows": 60,
       "tiers": {
         "S+": [
-          "Nami",
-          "Thresh"
+          "Rell"
         ],
         "S": [
-          "Alistar",
           "Janna",
-          "Rell",
-          "Senna"
+          "Nami",
+          "Thresh",
+          "Vel'Koz"
         ],
         "S-": [
+          "Alistar",
           "Rakan",
-          "Sona",
-          "Zilean",
-          "Zyra"
+          "Senna",
+          "Sona"
         ],
         "A+": [
           "Blitzcrank",
-          "Leona",
-          "Soraka",
-          "Vel'Koz"
+          "Taric",
+          "Zilean",
+          "Zyra"
         ],
         "A": [
           "Braum",
+          "Elise",
+          "Leona",
+          "Lux",
           "Poppy",
-          "Seraphine",
-          "Taric"
+          "Seraphine"
         ],
         "A-": [
-          "Elise",
-          "Lux",
+          "Maokai",
           "Milio",
-          "Morgana",
+          "Nidalee",
+          "Soraka",
           "Xerath"
         ],
         "B+": [
+          "Amumu",
           "Lulu",
-          "Maokai",
-          "Pyke"
-        ],
-        "B": [
-          "Brand",
-          "Nidalee",
-          "Renata Glasc",
+          "Morgana",
           "Swain"
         ],
-        "B-": [
-          "Amumu",
+        "B": [
           "Bard",
-          "Karma",
-          "Nautilus",
+          "Brand",
           "Pantheon",
-          "Tahm Kench"
+          "Pyke",
+          "Renata Glasc"
+        ],
+        "B-": [
+          "Karma",
+          "Nautilus"
         ]
       }
     }
@@ -358,7 +356,7 @@ export const lolMetaSnapshot = {
   "coverage": {
     "expectedRoles": 5,
     "filledRoles": 5,
-    "publishedRoleRows": 206,
+    "publishedRoleRows": 204,
     "incompleteSourceRoles": 0,
     "emptyPublishedRoles": 0,
     "duplicateTierRows": 0,
